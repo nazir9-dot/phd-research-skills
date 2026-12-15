@@ -4,7 +4,7 @@ description: Performs independent, evidence-based critical evaluation of academi
 license: MIT
 metadata:
   author: nazir9-dot
-  version: "0.1.1-dev"
+  version: "0.1.0"
 ---
 
 # Critical Reviewer

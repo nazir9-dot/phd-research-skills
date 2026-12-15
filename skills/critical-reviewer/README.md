@@ -3,9 +3,11 @@
 
 An open-source AI agent skill designed to provide independent, rigorous, and constructive scientific research evaluations.
 
-Version: 0.1.0  
-Status: Experimental  
-Licence: MIT
+- Version: 0.1.0 (experimental)
+- Status: Experimental
+- Licence: MIT
+
+The optimized instructions are retained for v0.1.0. The earlier `0.1.1-dev` identifier denotes an internal development iteration, not a preceding tagged release.
 
 ## What Makes It Different?
 
@@ -14,6 +16,8 @@ Critical Reviewer prioritizes scientific quality over agreement with the researc
 Unlike generic AI feedback, it uses structured evaluation criteria, evidence-grounded criticism, severity classification, and actionable recommendations.
 
 It is designed to challenge weak research decisions while recognizing scientifically defensible choices.
+
+The targeted refinements provide an immediate preliminary assessment when sufficient research information is available, default to Rapid Review when no mode is specified, and place consequential follow-up questions after useful feedback. Conditional reference loading and integrity safeguards are retained.
 
 ## Features
 
@@ -37,7 +41,7 @@ It is designed to challenge weak research decisions while recognizing scientific
 
 | Mode | Purpose |
 |---|---|
-| Rapid Review | Identify the most consequential weaknesses |
+| Rapid Review | Identify meaningful strengths, consequential concerns, and practical improvements |
 | Comprehensive Review | Conduct a structured scientific assessment |
 | Adversarial Review | Challenge assumptions and alternative explanations |
 | Simulated Peer Review | Produce a structured academic reviewer report |
@@ -125,7 +129,7 @@ All core safeguards apply regardless of reference selection. If a required refer
 
 1. Provide the research material to be reviewed.
 2. Specify the academic discipline and research stage.
-3. Select an appropriate review mode.
+3. Specify a review mode if desired; otherwise, the skill defaults to Rapid Review when research information is available.
 4. Define relevant evaluation criteria.
 5. Examine the reviewer's evidence and reasoning.
 6. Independently verify consequential criticisms.
@@ -182,6 +186,10 @@ It includes:
 - Major issue detection metrics
 - Severity classification assessment
 - Cross-platform testing protocols
+
+Exploratory reports: [GPT-6.1 Sol](../../evaluations/2026-12-15-opencode-pilot.md) and [DeepSeek](https://github.com/nazir9-dot/phd-research-skills/blob/main/evaluations/2026-12-15-deepseek-pilot.md).
+
+The selected GPT-6.1 Sol response provided more extensive methodological evaluation, although task framing may explain part of the difference. DeepSeek scores were 21/22 baseline, 16/22 original, and 19/22 optimized. Optimization reduced delayed feedback, but the response remained below baseline, with concerns about verbosity and disproportionate severity for missing information. Original and optimized prompts may have differed in completeness; missing execution records and subjective scoring preclude causal or general performance claims.
 
 ## Limitations
 

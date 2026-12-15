@@ -4,7 +4,7 @@ description: Discovers and evaluates academic journals using evidence-based veri
 license: MIT
 metadata:
   author: nazir9-dot
-  version: "0.1.1-dev"
+  version: "0.1.0"
 ---
 
 # Journal Scout

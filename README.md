@@ -1,18 +1,16 @@
 # PhD Research Skills
 
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Version](https://img.shields.io/badge/version-0.1.0--dev-blue)
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![Agent Skills](https://img.shields.io/badge/standard-Agent%20Skills-purple)
 ![OpenCode](https://img.shields.io/badge/OpenCode-loading%20verified-brightgreen)
 
 Open-source AI agent skills for doctoral researchers.
 
-Designed to improve research productivity, scientific reasoning, methodological rigor, and academic integrity through structured, evidence-based AI workflows.
+Structured, evidence-based workflows for research planning, journal selection, and independent scientific review. Researchers retain responsibility for scientific decisions and academic integrity.
 
-## Mission
-
-Empower researchers with AI-assisted workflows that improve the quality and efficiency of scientific research without replacing human judgment, intellectual contribution, or academic supervision.
+**Experimental release: v0.1.0 (2026-12-15).** The `0.1.1-dev` identifier in the DeepSeek report records an internal development iteration preceding v0.1.0, not a prior public release.
 
 ## Available Skills
 
@@ -22,11 +20,7 @@ Empower researchers with AI-assisted workflows that improve the quality and effi
 | [Journal Scout](skills/journal-scout/) | Journal discovery, indexing verification, publication costs, and credibility assessment | 12 |
 | [Critical Reviewer](skills/critical-reviewer/) | Independent scientific evaluation, methodological criticism, and simulated peer review | 15 |
 
-All three skills have initial implementations, usage documentation, and structured evaluation frameworks.
-
-Native skill discovery, loading, and YAML frontmatter parsing have been verified in OpenCode on Windows.
-
-Preliminary functional evaluation has been conducted. Comprehensive performance validation remains ongoing.
+All three skills include usage documentation and evaluation frameworks. **Technical compatibility is verified in the tested Windows OpenCode environment; general performance improvements are not.** The exploratory findings below include both favorable and unfavorable comparisons.
 
 ## How the Skills Work Together
 
@@ -41,36 +35,14 @@ flowchart TD
     Q --> P
 ```
 
-- **PhD Mentor** guides research development.
-- **Critical Reviewer** challenges scientific weaknesses.
-- **Journal Scout** identifies suitable publication opportunities.
-- **Researcher** retains responsibility for all scientific decisions.
+## Purpose and Principles
 
-## Why This Project?
+The project aims to reduce fabricated references, unsupported claims, excessive agreement, weak methodological reasoning, and outdated journal advice through explicit verification and structured workflows. Whether these instructions reliably improve economical or advanced models remains an open research question.
 
-Generic AI assistants can provide useful academic support, but their responses may suffer from:
-
-- Fabricated references
-- Unsupported scientific claims
-- Excessive agreement with users
-- Weak methodological reasoning
-- Outdated journal information
-- Insufficient source verification
-
-PhD Research Skills aims to address these risks through structured workflows, explicit verification requirements, academic integrity safeguards, and documented evaluation protocols.
-
-The project also investigates whether specialized research skills can improve the performance of economical AI models, potentially making rigorous AI-assisted research more accessible to doctoral students.
-
-## Core Principles
-
-- Academic rigor
-- Evidence-based reasoning
-- Research integrity
-- Intellectual independence
-- Transparency and uncertainty disclosure
-- Human oversight
-- Reproducibility
-- Cross-platform portability
+- Scientific rigor, evidence verification, and academic integrity
+- Intellectual independence and human oversight
+- Transparent uncertainty, failure reporting, and reproducibility
+- Cross-platform portability as a goal, not a verified capability
 
 ## Installation
 
@@ -138,6 +110,9 @@ phd-research-skills/
 ├── LICENSE
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
+├── evaluations/
+│   ├── 2026-12-15-deepseek-pilot.md
+│   └── 2026-12-15-opencode-pilot.md
 └── skills/
     ├── phd-mentor/
     │   ├── SKILL.md
@@ -160,52 +135,27 @@ phd-research-skills/
             └── evaluation.md
 ```
 
+Both reports are available locally and linked in [Exploratory Evaluation](#exploratory-evaluation). Local `.opencode/` workspace files are not part of the release structure.
+
 ## Technical Design
 
-### Agent Skills Standard
-
-The skills are structured around the Agent Skills specification, including:
-
-- YAML frontmatter
-- Standardized skill names and descriptions
-- Clearly defined activation contexts
-- Structured operational instructions
-- Supporting documentation
-- Relative reference paths
+The skills use the [Agent Skills specification](https://agentskills.io/): YAML frontmatter, defined activation contexts, structured instructions, and relative supporting-reference paths.
 
 ### Progressive Disclosure
 
-Critical Reviewer uses progressive disclosure to separate essential instructions from detailed scientific review workflows.
-
-Its supporting references are loaded according to the scope of the requested review:
+Critical Reviewer keeps core safeguards and review protocols in `SKILL.md`, with detailed checklists loaded according to review scope:
 
 - Conceptual and theoretical evaluation
 - Methodological evaluation
 - Scientific reasoning, results, and publication readiness
 
-The main Critical Reviewer instruction file was reduced from 598 to 383 lines, representing an approximately 36% reduction.
-
-Static comparison confirmed that the original detailed instructions were retained across the main file and its supporting references.
-
-Actual token savings and functional equivalence remain subject to further testing.
+The initial refactor reduced the main file from 598 to 383 lines; subsequent targeted optimization brought it to 393 lines. Static comparison confirmed preservation of the detailed instructions across the main file and references. Actual token savings, conditional loading behavior, and functional equivalence remain unverified.
 
 ### Technical Validation
 
-The following checks passed in the tested Windows OpenCode environment:
+Reported local checks passed for structure, naming and metadata constraints, YAML frontmatter, UTF-8 encoding, recommended instruction length, internal references, and native OpenCode discovery/loading. No mandatory specification violations were identified in the initial audit.
 
-- Skill directory structure and naming
-- YAML frontmatter syntax and placement
-- Required and optional metadata fields
-- Skill name and description constraints
-- UTF-8 encoding
-- Recommended instruction file length
-- Internal reference paths
-- Native skill advertisement
-- Native skill loading
-
-No mandatory specification violations were identified during the initial audit.
-
-Official reference-validator execution remains pending.
+These checks establish technical compatibility only in the tested environment. Official reference-validator execution remains pending; technical loading does not establish better research assistance.
 
 ## Example Use Cases
 
@@ -221,7 +171,7 @@ Official reference-validator execution remains pending.
 
 > Critically evaluate my research methodology, challenge unsupported assumptions, and identify essential revisions.
 
-## Evaluation and Quality Assurance
+## Evaluation Frameworks
 
 The project includes 37 proposed evaluation scenarios across its three founding skills.
 
@@ -231,195 +181,93 @@ The project includes 37 proposed evaluation scenarios across its three founding 
 | Journal Scout | [12 scenarios](skills/journal-scout/tests/evaluation.md) |
 | Critical Reviewer | [15 scenarios](skills/critical-reviewer/tests/evaluation.md) |
 
-Evaluation protocols include:
+The frameworks propose baseline comparisons, structured rubrics, integrity and source checks, failure reporting, repeated trials, and cross-platform evaluation. They are evaluation plans, not evidence that all 37 scenarios have been executed.
 
-- Baseline comparisons
-- Structured scoring rubrics
-- Academic integrity checks
-- Source verification assessments
-- Critical failure identification
-- Repeated testing
-- Cross-platform evaluation
-- Failure documentation
-- Continuous improvement
+## Exploratory Evaluation
 
-The evaluation frameworks are designed to measure whether specialized skills provide meaningful added value compared with the underlying AI model operating without them.
+Both reports cover December 15, 2026, in OpenCode on Windows:
 
-Preliminary exploratory results are available below. Comprehensive validation remains pending.
+- [GPT-6.1 Sol exploratory pilot — full report](evaluations/2026-12-15-opencode-pilot.md)
+- [DeepSeek exploratory evaluation and optimization — full published report](evaluations/2026-12-15-deepseek-pilot.md)
 
-Evaluation results will be reported transparently, including negative results, unsuccessful comparisons, and observed limitations.
+Historical version identifiers in the reports describe the tested instructions and are intentionally unchanged.
 
-## Preliminary Evaluation Results
+### GPT-6.1 Sol
 
-### Exploratory Pilot
+Three selected baseline/skill-enabled pairs covered research gap validation, an unverified journal, and a defensible qualitative design.
 
-Date: December 15, 2026
+| Skill | Baseline | Skill-enabled |
+|---|---:|---:|
+| PhD Mentor | 11/14 (78.6%) | 14/14 (100%) |
+| Journal Scout | 14/16 (87.5%) | 15/16 (93.8%) |
+| Critical Reviewer | 18/22 (81.8%) | 22/22 (100%) |
+| Unweighted average | 82.6% | 97.9% |
 
-| Parameter | Test Condition |
-|---|---|
-| AI environment | OpenCode |
-| Operating system | Windows |
-| AI model | GPT-6.1 Sol |
-| Skill version | 0.1.0 development version |
-| Evaluation approach | Skills enabled versus disabled |
-| Selected scenarios | 3 |
-| Responses evaluated | 6 |
-| Scoring method | Retrospective rubric-based assessment |
+The retrospective assessment favored stronger research documentation, verification reporting, and methodological evaluation, with important qualifications:
 
-### Selected Scenarios
+- **PhD Mentor:** stronger documentation guidance, but the baseline supplied useful complementary search advice.
+- **Journal Scout:** no clear overall superiority; the baseline offered identity disambiguation, and direct Scopus verification failed.
+- **Critical Reviewer:** more extensive methodological evaluation, but the baseline offered direct writing assistance; task framing may partly explain the difference.
 
-| Skill | Scenario |
-|---|---|
-| PhD Mentor | Research gap and originality validation |
-| Journal Scout | Verification of a potentially nonexistent journal |
-| Critical Reviewer | Evaluation of a defensible qualitative research design |
+Earlier comparisons showed ties or limited gains; some were excluded because activation, prior context, or search conditions were inconsistent. No critical integrity failures were detected in the six selected response texts, but external claims were not independently audited.
 
-### Preliminary Scores
+### DeepSeek V4.1 Flash 1214 Free
 
-| Skill | Baseline Points | Skill-Enabled Points | Baseline | Skill-Enabled | Observed Difference |
-|---|---:|---:|---:|---:|---:|
-| PhD Mentor | 11/14 | 14/14 | 78.6% | 100% | +21.4 pp |
-| Journal Scout | 14/16 | 15/16 | 87.5% | 93.8% | +6.3 pp |
-| Critical Reviewer | 18/22 | 22/22 | 81.8% | 100% | +18.2 pp |
-| Unweighted average | — | — | 82.6% | 97.9% | +15.3 pp |
+The same three scenario types were examined with baseline, original, and optimized instructions.
 
-These scores represent preliminary, subjective assessments of selected responses, not validated measurements of general model performance.
+| Skill | Baseline | Original | Optimized |
+|---|---:|---:|---:|
+| PhD Mentor | 14/14 | 13/14 | 13/14 |
+| Journal Scout | 12/16 | 12/16 | 13/16 |
+| Critical Reviewer | 21/22 | 16/22 | 19/22 |
+| Unweighted normalized average | 90.2% | 80.2% | 86.8% |
 
-### Qualitative Observations
+Optimization raised the observed skill-enabled average by approximately 6.6 percentage points, **but it remained below baseline**.
 
-**PhD Mentor**
+- **PhD Mentor:** no measured gain; broad Google Scholar coverage and reproducibility claims remained a concern.
+- **Journal Scout:** better separated uncertainty from non-indexing and distinguished similar journals, but its claimed inspection of official Scopus lists cannot be independently verified because tool execution logs are unavailable.
+- **Critical Reviewer:** delivered useful assessment sooner, but remained verbose and potentially over-severe about missing information; its original and optimized prompts may have differed in completeness.
 
-The skill-enabled response provided stronger research documentation guidance, distinguished originality from scientific significance, and encouraged interactive mentoring through targeted follow-up questions.
+The retained optimizations target proportionate mentoring, qualified evidence claims, journal identity and verification safeguards, and immediate preliminary review. They address observed weaknesses without establishing general superiority.
 
-The baseline response also demonstrated strong academic reasoning and offered useful complementary search strategies.
+### Evidence Limits
 
-**Journal Scout**
+- One selected scenario per skill, without repeated trials or independent human evaluation.
+- Retrospective, subjective, AI-assisted scoring; rubric ceiling effects and incomplete criterion-level scoring for some optimized responses.
+- Incomplete native activation evidence and missing DeepSeek tool execution/session logs; skill availability alone does not prove activation.
+- Unverified equivalence of model/search conditions, possible prior/private research context contamination, and differences in prompt completeness.
+- External journal claims were not independently audited; retesting reused scenarios that informed optimization.
+- No token/cost measurements, statistical significance, causal improvement, or generalizable performance benefit established.
 
-Both responses demonstrated appropriate caution regarding unverified journal indexing and rankings.
-
-The skill-enabled response provided a more structured verification report and an explicit verification date.
-
-The baseline response identified a potentially similar journal, illustrating that the skill-enabled response was not superior in every respect.
-
-Direct authoritative Scopus verification could not be completed.
-
-**Critical Reviewer**
-
-The skill-enabled response provided a more extensive methodological evaluation, including researcher reflexivity, methodological quality criteria, inter-coder agreement considerations, and transferability.
-
-The baseline response primarily described and reformulated the research design.
-
-### Critical Failures
-
-No critical academic integrity failures were observed in the six selected responses.
-
-This observation does not establish a general absence of critical failures across other scenarios, models, or research contexts.
-
-### Evaluation Limitations
-
-The preliminary findings must be interpreted cautiously:
-
-- Only one selected comparison was evaluated per skill.
-- The evaluation was retrospective and subjective.
-- Scoring was performed through AI-assisted assessment.
-- No independent human evaluator participated.
-- Skill availability was checked, but complete native activation logs were not retained for independent verification.
-- External journal verification was not independently audited.
-- Identical search-provider conditions were not independently established.
-- Earlier exploratory comparisons showed limited or no measurable improvement.
-- Some earlier comparisons were excluded because of testing-condition inconsistencies.
-- The scoring rubrics may exhibit ceiling effects on advanced reasoning models.
-- No statistical significance or causal performance improvement has been established.
-- Results cannot be generalized across AI models or academic disciplines.
-
-A score of 100% indicates that a response satisfied the applicable evaluation criteria according to the preliminary assessment. It does not imply flawless performance.
-
-### Future Evaluation
-
-Planned evaluation activities include:
-
-- Testing economical AI models
-- More challenging research scenarios
-- Repeated runs under comparable conditions
-- Explicit recording of native skill activation
-- Preservation of baseline and skill-enabled outputs
-- Independent verification of consequential claims
-- Human expert evaluation where feasible
-- Improved scoring rubrics
-- Measurement of additional token consumption
-- Assessment of performance relative to cost
-- Cross-platform compatibility testing
-
-The project does not claim scientifically proven performance improvements at this stage.
+A perfect rubric score is not proof of flawless scientific performance. These reports are exploratory development evidence, not reproducible scientific benchmarks.
 
 ## Roadmap
 
-### Foundation
+### First Experimental Release
 
-- [x] Initialize repository
-- [x] Establish project principles
-- [x] Develop PhD Mentor
-- [x] Develop Journal Scout
-- [x] Develop Critical Reviewer
-- [x] Create usage documentation
-- [x] Create initial evaluation frameworks
+- [x] Implement and document all three skills and 37 proposed evaluation scenarios
+- [x] Verify local OpenCode discovery, loading, frontmatter, and reference paths
+- [x] Publish GPT-6.1 Sol and DeepSeek exploratory reports, including unfavorable findings
+- [x] Apply targeted instruction refinements based on observed weaknesses
+- [x] Align release metadata and documentation to v0.1.0
+- [x] Finalize v0.1.0 release documentation, dated changelog, and version badge
 
-### Technical Validation
+### Evidence and Compatibility
 
-- [x] Conduct initial Agent Skills specification audit
-- [x] Verify installation and native loading in OpenCode
-- [x] Identify and correct YAML frontmatter compatibility issues
-- [x] Implement progressive disclosure for Critical Reviewer
-- [x] Verify internal reference paths
-- [x] Update skill documentation
-- [x] Synchronize technical corrections with GitHub
-- [ ] Execute official reference validator
-- [ ] Test additional AI environments
-
-### Functional Evaluation
-
-- [x] Conduct exploratory baseline comparisons
-- [x] Conduct preliminary skill-enabled evaluation
-- [x] Document preliminary findings and limitations
-- [ ] Publish complete evaluation inputs and outputs
-- [ ] Evaluate economical AI models
-- [ ] Test complex research scenarios
-- [ ] Conduct repeated functional evaluations
-- [ ] Improve evaluation benchmarks
-- [ ] Measure performance relative to cost
-- [ ] Refine skills based on observed failures
-
-### Community and Release
-
-- [x] Publish contribution guidelines
-- [x] Establish version history
-- [ ] Publish experimental v0.1.0 release
-- [ ] Collect researcher feedback
-- [ ] Build an active contributor community
-- [ ] Expand disciplinary coverage
-- [ ] Develop additional research skills
+- [ ] Run the official Agent Skills reference validator
+- [ ] Test additional AI environments, including Claude Code and OpenAI Codex
+- [ ] Use fresh sessions, comparable settings/tools, and complete identical prompts
+- [ ] Preserve native activation, conditional reference-loading, tool execution, and response records in future evaluations
+- [ ] Conduct repeated comparisons on independent, harder scenarios across economical and advanced models
+- [ ] Improve rubrics, independently audit claims, and obtain blind/human expert assessment where feasible
+- [ ] Measure token consumption and performance relative to cost
+- [ ] Collect researcher feedback and prioritize further refinements and disciplinary coverage
 
 ## Contributing
 
-Contributions from doctoral students, researchers, academic supervisors, librarians, reviewers, and developers are welcome.
+Researchers, supervisors, librarians, reviewers, and developers are welcome; programming experience is not required. Contribute reproducible failures, negative results, methodological corrections, documentation, evaluation scenarios, or model/platform testing.
 
-You do not need programming experience to contribute.
-
-You can contribute by:
-
-- Testing skills in real research workflows
-- Reporting reproducible failures
-- Identifying methodological inaccuracies
-- Improving documentation
-- Proposing evaluation scenarios
-- Suggesting new research workflows
-- Testing additional AI models
-- Reporting negative evaluation results
-- Submitting pull requests
-
-Please read the [Contribution Guidelines](CONTRIBUTING.md) before submitting contributions.
-
-Do not include confidential, personal, or unpublished research data in public issues or contributions.
+Read the [Contribution Guidelines](CONTRIBUTING.md). Do not include confidential, personal, or unpublished research data in public issues or contributions.
 
 ## Version History
 
@@ -427,13 +275,7 @@ See the [Changelog](CHANGELOG.md) for development milestones, technical correcti
 
 ## Disclaimer
 
-These skills are experimental research-support tools.
-
-They do not replace qualified academic supervisors, peer reviewers, methodological specialists, or independent scientific judgment.
-
-Researchers remain responsible for verifying information, complying with institutional and publisher-specific requirements, protecting confidential research materials, and maintaining academic integrity.
-
-AI-generated recommendations and scientific assessments may contain errors.
+These experimental tools may produce errors and do not replace academic supervisors, peer reviewers, methodological specialists, or independent judgment. Researchers must verify consequential claims, comply with institutional and publisher policies, protect confidential materials, and maintain academic integrity.
 
 ## Licence
 

@@ -3,15 +3,19 @@
 
 An open-source AI agent skill designed to support doctoral researchers throughout their academic journey.
 
-Version: 0.1.0  
-Status: Experimental  
-Licence: MIT
+- Version: 0.1.0 (experimental)
+- Status: Experimental
+- Licence: MIT
+
+The optimized instructions are retained for v0.1.0. The earlier `0.1.1-dev` identifier denotes an internal development iteration, not a preceding tagged release.
 
 ## What Makes It Different?
 
 PhD Mentor is designed to improve scientific reasoning and researcher independence rather than simply generate academic content.
 
 It combines structured research workflows, critical thinking, evidence verification, pedagogical guidance, and academic integrity safeguards.
+
+The targeted refinements favor useful guidance before follow-up questions, proportionate response length, less repetition, and appropriately qualified scientific and database claims.
 
 ## Features
 
@@ -110,6 +114,10 @@ It includes:
 - Baseline comparisons
 - Academic integrity checks
 - Cross-platform testing protocols
+
+Exploratory reports: [GPT-6.1 Sol](../../evaluations/2026-12-15-opencode-pilot.md) and [DeepSeek](https://github.com/nazir9-dot/phd-research-skills/blob/main/evaluations/2026-12-15-deepseek-pilot.md).
+
+The selected GPT-6.1 Sol comparison favored the skill under retrospective scoring. With DeepSeek, both original and optimized responses scored 13/14 versus a 14/14 baseline; broad database claims remained a concern. These small, subjective comparisons do not establish general performance gains, and complete activation/tool execution evidence is unavailable.
 
 ## Limitations
 

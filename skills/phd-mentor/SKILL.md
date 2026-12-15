@@ -4,7 +4,7 @@ description: Provides structured, evidence-based doctoral research mentorship ac
 license: MIT
 metadata:
   author: nazir9-dot
-  version: "0.1.1-dev"
+  version: "0.1.0"
 ---
 
 # PhD Mentor

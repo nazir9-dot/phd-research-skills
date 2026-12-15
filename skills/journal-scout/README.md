@@ -3,15 +3,19 @@
 
 An open-source AI agent skill designed to help researchers discover, verify, and evaluate academic publication opportunities.
 
-Version: 0.1.0  
-Status: Experimental  
-Licence: MIT
+- Version: 0.1.0 (experimental)
+- Status: Experimental
+- Licence: MIT
+
+The optimized instructions are retained for v0.1.0. The earlier `0.1.1-dev` identifier denotes an internal development iteration, not a preceding tagged release.
 
 ## What Makes It Different?
 
 Journal Scout prioritizes verified publication intelligence over generic journal recommendations.
 
 It helps researchers assess journal suitability, indexing, rankings, publication costs, credibility, and submission requirements through structured, evidence-based workflows.
+
+The targeted refinements strengthen journal identity matching, distinguish authoritative verification from indirect evidence, and separate unverified indexing from confirmed non-indexing. Unsuccessful searches do not establish nonexistence or predatory publishing.
 
 ## Features
 
@@ -151,6 +155,10 @@ It includes:
 - Baseline performance comparisons
 - Source verification requirements
 - Cross-platform testing protocols
+
+Exploratory reports: [GPT-6.1 Sol](../../evaluations/2026-12-15-opencode-pilot.md) and [DeepSeek](https://github.com/nazir9-dot/phd-research-skills/blob/main/evaluations/2026-12-15-deepseek-pilot.md).
+
+The GPT-6.1 Sol response improved reporting structure, but the baseline offered useful identity disambiguation and no clear overall superiority was established. DeepSeek scores were 12/16 baseline, 12/16 original, and 13/16 optimized. The optimized response handled uncertainty more clearly, but its claimed inspection of official Scopus lists cannot be verified without the missing tool execution logs. General performance gains remain unverified.
 
 ## Limitations
 
