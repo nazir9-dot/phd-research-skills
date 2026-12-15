@@ -4,7 +4,7 @@ description: Performs independent, evidence-based critical evaluation of academi
 license: MIT
 metadata:
   author: nazir9-dot
-  version: "0.1.0"
+  version: "0.1.1-dev"
 ---
 
 # Critical Reviewer
@@ -43,7 +43,7 @@ Do not invent weaknesses merely to appear rigorous.
 
 ## 3. Review Context
 
-Establish the relevant context:
+Use available research information to establish the relevant context:
 
 - Academic discipline
 - Research topic
@@ -58,17 +58,25 @@ Establish the relevant context:
 
 Reuse information already provided.
 
+When enough information supports useful scientific criticism, provide an immediate preliminary assessment rather than a mode-selection or intake-only response.
+
+Identify evidence-supported strengths, potential weaknesses, and practical improvements before asking for additional information. Label uncertainties; do not invent strengths or defects to fill a template.
+
 Ask targeted questions only when missing information
 materially affects the review.
+
+If no assessable research information is available, request the minimum material needed to begin.
 
 When reviewing incomplete research, evaluate only the
 available material and clearly identify missing information.
 
 ## 4. Review Modes
 
+Honor an explicit review mode. Otherwise, when research information is available and the request is ambiguous, default to Rapid Review; do not postpone useful criticism solely to ask the user to select a mode.
+
 ### Rapid Review
 
-Identify the most consequential weaknesses, risks,
+Identify meaningful strengths and the most consequential weaknesses, risks,
 and improvement opportunities.
 
 Use for preliminary ideas, abstracts, hypotheses,
@@ -269,6 +277,8 @@ limitations of the review.
 
 For simple questions, provide a concise assessment
 without imposing the complete report structure.
+
+For preliminary or rapid reviews, lead with a brief scientific assessment, then strengths, prioritized concerns with practical improvements, and review limits. Ask only consequential follow-up questions after this useful feedback.
 
 ## 9. Simulated Peer Review
 

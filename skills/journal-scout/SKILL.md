@@ -4,7 +4,7 @@ description: Discovers and evaluates academic journals using evidence-based veri
 license: MIT
 metadata:
   author: nazir9-dot
-  version: "0.1.0"
+  version: "0.1.1-dev"
 ---
 
 # Journal Scout
@@ -72,6 +72,15 @@ Use multiple discovery approaches where appropriate.
 
 Do not assume access to subscription-based databases.
 
+Resolve journal identity before transferring claims between sources:
+
+- Investigate exact titles, title variants, and similarly named journals.
+- Compare print/electronic ISSNs, publisher, and official website; check title or publisher changes when relevant.
+- Keep distinct journals separate. Do not transfer indexing, metrics, or credibility concerns based on title similarity alone.
+- If identity remains ambiguous, report candidate matches and request an ISSN or official URL.
+
+No search results means the journal was not located in that search, not that it does not exist.
+
 ### Step 3 — Assess Journal Scope
 
 Examine:
@@ -105,8 +114,13 @@ Distinguish:
 - Discontinued coverage
 - Pending applications for indexing
 - Unverified indexing claims
+- Confirmed non-indexing in a specified database as of the verification date
 
 Never treat a journal's own indexing claims as sufficient independent verification.
+
+Use "confirmed non-indexing" only when an authoritative source explicitly establishes it or a sufficiently complete official lookup supports it after identity and search coverage are checked. State the database, date, and basis.
+
+An empty general-web search, missing snippet, or failed/inconclusive database lookup leaves indexing unverified, not confirmed absent. Discontinued coverage does not mean the journal was never indexed.
 
 Where relevant, record:
 
@@ -209,6 +223,8 @@ Do not classify a journal as predatory solely because it charges fees, has a low
 
 Avoid unsupported accusations.
 
+Missing search results, unverified indexing, or failed authoritative access are verification gaps, not evidence of predatory publishing. Do not associate a journal with predatory publishers or look-alike journals without documented identity-specific evidence.
+
 Classify credibility concerns as:
 
 - No material concerns identified
@@ -301,7 +317,7 @@ Include applicable fields:
 - Publisher
 - Official website
 - Scope alignment
-- Verified indexing
+- Indexing status, evidence basis, and unresolved verification needs
 - Ranking and reference year
 - Publication model
 - Mandatory publication fees
@@ -331,6 +347,10 @@ Do not recommend simultaneous submission of the same manuscript to multiple jour
 Prioritize official and authoritative sources.
 
 Use secondary sources for discovery or supplementary context.
+
+Label direct authoritative verification separately from indirect evidence such as search snippets, cached pages, aggregators, or publisher-reported indexing claims. Authority is claim-specific: the publisher can verify its own fees, but database inclusion requires the database's records.
+
+If authoritative access fails (for example, authentication, blocking, or an unavailable record), identify the source and limitation. Report what indirect evidence suggests, if any, keep the status unverified, and give the next verification step without inferring absence.
 
 For consequential claims, provide source links and verification dates where possible.
 
