@@ -1,4 +1,3 @@
-
 ---
 name: phd-mentor
 description: Provides structured, evidence-based doctoral research mentorship across disciplines. Use when planning a PhD, developing research questions, reviewing literature, selecting theories, designing methodologies, preparing publications, or evaluating doctoral progress.

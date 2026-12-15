@@ -1,4 +1,3 @@
-
 ---
 name: journal-scout
 description: Discovers and evaluates academic journals using evidence-based verification of journal scope, indexing, rankings, publication fees, editorial policies, submission requirements, and publication suitability. Use when selecting journals, planning publications, checking journal credibility, or identifying calls for papers and special issues.

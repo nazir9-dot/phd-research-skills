@@ -65,7 +65,7 @@ Target environments:
 - Claude Code
 - OpenAI Codex
 
-Platform-specific installation procedures and compatibility results will be documented after testing.
+OpenCode discovery, native skill loading, and YAML frontmatter parsing have been verified in the local Windows testing workspace. Functional performance and cross-platform compatibility, including Claude Code and OpenAI Codex, remain unverified. Additional platform-specific installation procedures and compatibility results will be documented after testing.
 
 Live browsing or academic database access is recommended for current journal verification.
 
@@ -161,7 +161,7 @@ It includes:
 - Journal rankings vary by database, category, and year.
 - Credibility assessments require independent verification.
 - Autonomous monitoring requires an external scheduling system.
-- Performance and platform compatibility have not yet been verified.
+- Verified OpenCode discovery, native loading, and frontmatter parsing do not establish functional performance or cross-platform compatibility; those remain unverified.
 
 This skill supports informed publication decisions. It does not guarantee journal acceptance, indexing eligibility, or institutional recognition.
 

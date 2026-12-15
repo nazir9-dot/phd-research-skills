@@ -22,7 +22,7 @@ It is designed to challenge weak research decisions while recognizing scientific
 - Originality claim evaluation
 - Literature review assessment
 - Theoretical framework evaluation
-- Hypothesis and proposition testing
+- Hypothesis and proposition evaluation
 - Quantitative methodology review
 - Qualitative methodology review
 - Mixed-methods evaluation
@@ -67,7 +67,25 @@ Target environments:
 - Claude Code
 - OpenAI Codex
 
-Platform-specific installation procedures and compatibility results will be documented after testing.
+OpenCode discovery, native skill loading, and YAML frontmatter parsing have been verified in the local Windows testing workspace. Functional performance and cross-platform compatibility, including Claude Code and OpenAI Codex, remain unverified. Additional platform-specific installation procedures and compatibility results will be documented after testing.
+
+## Progressive Disclosure and References
+
+`SKILL.md` keeps the operating principles, review modes, evidence protocol, severity classifications, output formats, and academic integrity safeguards available whenever the skill is loaded. Detailed review checklists are stored in the `references/` directory:
+
+| Reference | Load before evaluating |
+|---|---|
+| [Conceptual review](references/conceptual-review.md) | Research problems, objectives, originality, contributions, literature reviews, theories, hypotheses, or propositions (sections 5.1–5.5). |
+| [Methodology review](references/methodology-review.md) | Research design, epistemology, sampling, data collection, measurement, quantitative/qualitative analysis, or mixed-methods integration (section 5.6). |
+| [Reasoning, results, and readiness](references/reasoning-results-and-readiness.md) | Evidence, citations, scientific reasoning, results, interpretation, writing, argumentation, or publication readiness (sections 5.7–5.10). |
+
+Reference contents are not loaded automatically with `SKILL.md`. The agent must read the relevant files from the skill's base directory before evaluating those aspects.
+
+- Comprehensive reviews, simulated peer reviews, and overall publication readiness assessments require all three references before an assessment is formed.
+- Rapid, adversarial, and doctoral defense work require the references matching the aspects examined; additional references must be loaded if the scope expands.
+- Simple questions require only the references needed for the actual question.
+
+All core safeguards apply regardless of reference selection. If a required reference cannot be read, the agent must disclose the limitation, avoid claiming to have applied its checklist, and limit the assessment to available instructions and evidence. Loading references does not authorize access to confidential documents or external services.
 
 ## Example Prompts
 
@@ -173,7 +191,7 @@ It includes:
 - Specialized methods may require qualified human experts.
 - Scientific standards vary across disciplines.
 - Simulated peer review does not predict actual editorial decisions.
-- Performance and platform compatibility have not yet been verified.
+- Verified OpenCode discovery, native loading, and frontmatter parsing do not establish functional performance or cross-platform compatibility; those remain unverified.
 
 This skill complements human scientific judgment. It does not replace qualified academic reviewers, doctoral supervisors, or methodological specialists.
 
